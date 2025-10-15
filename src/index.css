@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌈 Estilos personalizados opcionales */
+body {
+  @apply bg-gray-100 text-gray-800 font-sans;
+}
+
+/* 💫 Animaciones suaves en botones y tarjetas */
+button, .transition-all {
+  @apply transition-all duration-200 ease-in-out;
+}
+
+/* ✨ Sombras suaves globales */
+.shadow-lg {
+  @apply shadow-md hover:shadow-lg;
+}
+
+/* 📱 Ajuste del contenedor principal */
+#root {
+  @apply min-h-screen;
+}
